@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Logger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>💪 Workout Logger</h1>
+            <p>Track your fitness. Track your progress.</p>
+        </header>
+
+        <section class="stats">
+            <div class="card">
+                <h3>Total Workouts</h3>
+                <h2 id="total">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Exercises</h3>
+                <h2 id="exercises">0</h2>
+            </div>
+        </section>
+
+        <section class="workout-form">
+            <h2>Add Your Workout</h2>
+
+            <input type="text" id="exercise"
+                placeholder="Exercise Name">
+
+            <input type="number" id="sets"
+                placeholder="Number of Sets" min="1">
+
+            <input type="number" id="reps"
+                placeholder="Number of Reps" min="1">
+
+            <input type="number" id="duration"
+                placeholder="Duration (minutes)" min="0">
+
+            <button onclick="addWorkout()">
+                + Add Workout
+            </button>
+        </section>
+
+        <section class="history">
+            <h2>Workout History</h2>
+            <div id="workoutList"></div>
+        </section>
+
+        <footer>
+            <p>© 2026 Workout Logger | Team 5 - Work High</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
